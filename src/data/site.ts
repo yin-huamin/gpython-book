@@ -5,7 +5,7 @@ export const BOOK = {
   description:
     '一本写给有 R 基础、零 Python 的生物学研究生的入门书：从变量与字符串讲到 k-mer、de Bruijn graph 与基因组组装，共 25 章、5 篇。',
   updated: '2026-11-29',
-  base: '/GenomicPythonStudyBook/',
+  base: '/gpython-book/',
   home: 'https://yin-huamin.github.io/',
   github: 'https://github.com/yin-huamin/GenomicPythonStudyBook',
 };

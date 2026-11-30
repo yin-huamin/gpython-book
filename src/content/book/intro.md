@@ -20,7 +20,7 @@ updated: "2026-11-29"
 
 ## 全书结构
 
-![图 1 全书地图：五篇与 25 章的主线](/GenomicPythonStudyBook/figures/fig01.svg)
+![图 1 全书地图：五篇与 25 章的主线](/gpython-book/figures/fig01.svg)
 
 
 全书分五篇：

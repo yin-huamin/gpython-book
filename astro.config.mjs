@@ -14,7 +14,7 @@ function rehypeLazyImages() {
 
 export default defineConfig({
   site: 'https://yin-huamin.github.io',
-  base: '/GenomicPythonStudyBook/',
+  base: '/gpython-book/',
   markdown: {
     rehypePlugins: [rehypeLazyImages],
     shikiConfig: {

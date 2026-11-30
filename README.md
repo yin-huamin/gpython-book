@@ -5,7 +5,7 @@
 - 作者：YHM
 - 版本：2026-11-29
 - 结构：导读 + 5 篇 25 章 + 附录
-- 站点 base：`/GenomicPythonStudyBook/`
+- 站点 base：`/gpython-book/`
 
 ## 目录
 
@@ -25,26 +25,26 @@ GenomicPythonStudyBook/
 ## 本地预览与构建
 
 ```bash
-cd GenomicPythonStudyBook
+cd project-03-GenomicPythonStudyBook
 npm install          # 首次；本机已带 node_modules 时可跳过
-npm run dev          # 开发预览，打开 http://localhost:4321/GenomicPythonStudyBook/
+npm run dev          # 开发预览，打开 http://localhost:4321/gpython-book/
 npm run build        # astro build && pagefind --site dist
 npm run preview      # 预览构建产物
 ```
 
-`dist/` 需要从站点根路径访问（因为 `base` 是 `/GenomicPythonStudyBook/`），直接双击 `dist/index.html` 不会加载样式与相对链接。
+`dist/` 需要从站点根路径访问（因为 `base` 是 `/gpython-book/`），直接双击 `dist/index.html` 不会加载样式与相对链接。
 
 ## 部署到 GitHub Pages
 
-- 线上地址：https://yin-huamin.github.io/GenomicPythonStudyBook/
-- 仓库：https://github.com/yin-huamin/GenomicPythonStudyBook
+- 线上地址：https://yin-huamin.github.io/gpython-book/
+- 仓库：https://github.com/yin-huamin/gpython-book
 - 推送 `main` 触发 `.github/workflows/deploy.yml`；仓库 Settings → Pages 的 Source 设为 **GitHub Actions**。
-- `astro.config.mjs` 的 `base` 必须与仓库名一致（当前 `/GenomicPythonStudyBook/`），`site` 为 `https://yin-huamin.github.io`。
+- `astro.config.mjs` 的 `base` 必须与仓库名一致（当前 `/gpython-book/`），`site` 为 `https://yin-huamin.github.io`。
 
 首次上传：
 
 ```bash
-cd GenomicPythonStudyBook
+cd project-03-GenomicPythonStudyBook
 git init -b main
 git add -A
 git commit -m "init: 基因组拼装 Python 入门"
