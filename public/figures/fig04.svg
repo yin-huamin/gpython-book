@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="480" y="40" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">generator：一次只让一个 record 通过流水线</text>
+<rect x="40" y="90" width="190" height="62" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="135" y="126" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">文件</text>
+<line x1="232" y1="121" x2="258" y2="121" stroke="#8a99a8" stroke-width="2.4"/><polygon points="258,121 249.9,124.9 249.9,117.1" fill="#8a99a8"/>
+<rect x="265" y="90" width="190" height="62" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="360" y="126" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">for line in f</text>
+<line x1="457" y1="121" x2="483" y2="121" stroke="#8a99a8" stroke-width="2.4"/><polygon points="483,121 474.9,124.9 474.9,117.1" fill="#8a99a8"/>
+<rect x="490" y="90" width="190" height="62" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="585" y="126" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">yield record</text>
+<line x1="682" y1="121" x2="708" y2="121" stroke="#8a99a8" stroke-width="2.4"/><polygon points="708,121 699.9,124.9 699.9,117.1" fill="#8a99a8"/>
+<rect x="715" y="90" width="190" height="62" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="810" y="126" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">分析 / 写出</text>
+<text x="60" y="230" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">list(所有 record)</text>
+<rect x="230" y="212" width="620" height="26" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<rect x="230" y="212" width="600" height="26" rx="6" fill="#f3c6c6" stroke="#e3a3a3" stroke-width="1.6"/>
+<text x="850" y="231" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="normal">内存峰值 = 全部数据</text>
+<text x="60" y="300" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">generator</text>
+<rect x="230" y="282" width="620" height="26" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<rect x="230" y="282" width="60" height="26" rx="6" fill="#bfe3d8" stroke="#8fc7c0" stroke-width="1.6"/>
+<text x="850" y="301" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="normal">内存 ≈ 一条 record</text>
+<text x="480" y="370" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">lazy：下游要一条，上游才算一条</text>
+</svg>

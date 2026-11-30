@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="430" fill="#ffffff"/>
+<text x="480" y="40" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">FASTQ 的四行是一条 record 的边界</text>
+<rect x="80" y="100" width="380" height="44" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="100" y="129" font-size="15" fill="#2f6fa8" text-anchor="start" font-weight="bold">@read1</text>
+<line x1="470" y1="122" x2="510" y2="122" stroke="#8a99a8" stroke-width="2.4"/><polygon points="510,122 501.9,125.9 501.9,118.1" fill="#8a99a8"/>
+<text x="525" y="127" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">read ID，以 @ 开头</text>
+<rect x="80" y="162" width="380" height="44" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="100" y="191" font-size="15" fill="#1f2a37" text-anchor="start" font-weight="normal">ACGTACGT</text>
+<line x1="470" y1="184" x2="510" y2="184" stroke="#8a99a8" stroke-width="2.4"/><polygon points="510,184 501.9,187.9 501.9,180.1" fill="#8a99a8"/>
+<text x="525" y="189" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">sequence</text>
+<rect x="80" y="224" width="380" height="44" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="100" y="253" font-size="15" fill="#8a99a8" text-anchor="start" font-weight="normal">+</text>
+<line x1="470" y1="246" x2="510" y2="246" stroke="#8a99a8" stroke-width="2.4"/><polygon points="510,246 501.9,249.9 501.9,242.1" fill="#8a99a8"/>
+<text x="525" y="251" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">分隔符，可重复 ID</text>
+<rect x="80" y="286" width="380" height="44" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="100" y="315" font-size="15" fill="#e76f51" text-anchor="start" font-weight="bold">IIIIIIII</text>
+<line x1="470" y1="308" x2="510" y2="308" stroke="#8a99a8" stroke-width="2.4"/><polygon points="510,308 501.9,311.9 501.9,304.1" fill="#8a99a8"/>
+<text x="525" y="313" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">quality，每个字符对应一个碱基</text>
+<text x="480" y="385" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">Phred：! = 0，I = 40，~ = 93；quality 长度必须等于 sequence 长度</text>
+</svg>

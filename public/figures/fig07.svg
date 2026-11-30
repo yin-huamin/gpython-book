@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="480" y="40" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">同样四条 reads：overlap graph 与 de Bruijn graph</text>
+<rect x="30" y="80" width="440" height="400" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="250" y="112" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">Overlap graph：reads 做节点</text>
+<line x1="116" y1="190" x2="224" y2="150" stroke="#c0a3a3" stroke-width="2"/><polygon points="224,150 217.8,156.5 215.0,149.1" fill="#c0a3a3"/>
+<line x1="276" y1="150" x2="304" y2="290" stroke="#c0a3a3" stroke-width="2"/><polygon points="304,290 298.6,282.8 306.2,281.3" fill="#c0a3a3"/>
+<line x1="356" y1="290" x2="144" y2="360" stroke="#c0a3a3" stroke-width="2"/><polygon points="144,360 150.5,353.7 152.9,361.2" fill="#c0a3a3"/>
+<line x1="116" y1="190" x2="144" y2="360" stroke="#c0a3a3" stroke-width="2"/><polygon points="144,360 138.8,352.6 146.5,351.4" fill="#c0a3a3"/>
+<circle cx="90" cy="190" r="30" fill="#ffffff" stroke="#e76f51" stroke-width="2"/>
+<text x="90" y="195" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">ATG</text>
+<circle cx="250" cy="150" r="30" fill="#ffffff" stroke="#e76f51" stroke-width="2"/>
+<text x="250" y="155" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">TGC</text>
+<circle cx="330" cy="290" r="30" fill="#ffffff" stroke="#e76f51" stroke-width="2"/>
+<text x="330" y="295" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">GCG</text>
+<circle cx="170" cy="360" r="30" fill="#ffffff" stroke="#e76f51" stroke-width="2"/>
+<text x="170" y="365" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">CGT</text>
+<rect x="490" y="80" width="440" height="400" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="710" y="112" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">de Bruijn graph：k−1-mer 做节点</text>
+<line x1="560" y1="230" x2="680" y2="170" stroke="#8fc7c0" stroke-width="2"/><polygon points="680,170 674.5,177.1 671.0,170.1" fill="#8fc7c0"/>
+<line x1="680" y1="170" x2="800" y2="230" stroke="#8fc7c0" stroke-width="2"/><polygon points="800,230 791.0,229.9 794.5,222.9" fill="#8fc7c0"/>
+<line x1="800" y1="230" x2="740" y2="320" stroke="#8fc7c0" stroke-width="2"/><polygon points="740,320 741.2,311.1 747.8,315.4" fill="#8fc7c0"/>
+<line x1="740" y1="320" x2="600" y2="360" stroke="#8fc7c0" stroke-width="2"/><polygon points="600,360 606.7,354.0 608.9,361.5" fill="#8fc7c0"/>
+<circle cx="560" cy="230" r="28" fill="#ffffff" stroke="#2a9d8f" stroke-width="2"/>
+<text x="560" y="235" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">AT</text>
+<circle cx="680" cy="170" r="28" fill="#ffffff" stroke="#2a9d8f" stroke-width="2"/>
+<text x="680" y="175" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">TG</text>
+<circle cx="800" cy="230" r="28" fill="#ffffff" stroke="#2a9d8f" stroke-width="2"/>
+<text x="800" y="235" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">GC</text>
+<circle cx="740" cy="320" r="28" fill="#ffffff" stroke="#2a9d8f" stroke-width="2"/>
+<text x="740" y="325" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">CG</text>
+<circle cx="600" cy="360" r="28" fill="#ffffff" stroke="#2a9d8f" stroke-width="2"/>
+<text x="600" y="365" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">GT</text>
+<text x="710" y="450" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">边 = k-mer，节点数远少于 reads</text>
+</svg>

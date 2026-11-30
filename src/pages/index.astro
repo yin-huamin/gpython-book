@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import BookLayout from '../layouts/BookLayout.astro';
+import { BOOK, PARTS } from '../data/site';
+
+const B = import.meta.env.BASE_URL;
+const chapters = (await getCollection('book'))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((entry) => ({ id: entry.id, label: entry.data.label, name: entry.data.name, part: entry.data.part }));
+const main = chapters.filter((c) => c.id !== 'intro' && c.id !== 'appendix');
+const appendix = chapters.find((c) => c.id === 'appendix');
+const first = main[0];
+const groups = PARTS.map((p) => ({ ...p, items: main.filter((c) => c.part === p.id) }));
+---
+
+<BookLayout chapters={chapters}>
+  <p class="chapter-label">Python 入门 · 基因组拼装</p>
+  <h1>{BOOK.title}</h1>
+  <p class="chapter-updated">{BOOK.subtitle}　·　{BOOK.author}　·　最后更新 {BOOK.updated}</p>
+
+  <p>{BOOK.description}</p>
+  <p>
+    写给已经会一点 R、熟悉 FASTA/FASTQ 与测序流程，但第一次系统写 Python 的读者。全书的主线是：先把 Python 当成处理序列的工具，再一路走到 k-mer、de Bruijn graph 与基因组组装。
+  </p>
+  <p><a href={`${B}${first.id}/`}>开始阅读</a></p>
+
+  <h2>全书章节</h2>
+  {
+    groups.map((group) =>
+      group.items.length > 0 ? (
+        <div class="cover-part">
+          <h3>{group.title}</h3>
+          <ol>
+            {group.items.map((chapter) => (
+              <li>
+                <a href={`${B}${chapter.id}/`}>
+                  {chapter.label} {chapter.name}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ) : null,
+    )
+  }
+
+  <h2>附录</h2>
+  <p>{appendix ? <a href={`${B}${appendix.id}/`}>{appendix.label} {appendix.name}</a> : null}</p>
+
+  <h2>阅读建议</h2>
+  <ul>
+    <li><strong>完整精读</strong>：第 1–7 章打基础，第 8–15 章学编程，第 16–18 章进入科学计算，第 19–23 章是组装主线，第 24–25 章进阶。</li>
+    <li><strong>直取组装</strong>：先读第 10–12、20–23 章；卡在语法上再回查前面。</li>
+    <li><strong>只补 Python</strong>：第 1–15 章，配合附录速查。</li>
+    <li><strong>30 分钟速览</strong>：第 2、3、20、21、22 章。</li>
+  </ul>
+
+  <h2>代码与版本</h2>
+  <p>示例使用 Python 3.11+，主要依赖 numpy、pandas、biopython、pysam 与 torch；环境准备见第 1 章。</p>
+</BookLayout>

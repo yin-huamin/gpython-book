@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="430" fill="#ffffff"/>
+<text x="480" y="40" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">N50：把 contig 从长到短排，累计到一半时的长度</text>
+<line x1="110" y1="340" x2="880" y2="340" stroke="#123a5c" stroke-width="1.6"/>
+<line x1="110" y1="340" x2="110" y2="90" stroke="#123a5c" stroke-width="1.6"/>
+<polyline points="110,340 200,340 200,279 290,279 290,233 380,233 380,197 470,197 470,171 560,171 560,151 650,151 650,135 740,135 740,125 830,125 830,120" fill="none" stroke="#2a9d8f" stroke-width="2.4"/>
+<line x1="110" y1="230" x2="880" y2="230" stroke="#e76f51" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="890" y="234" font-size="12" fill="#e76f51" text-anchor="start" font-weight="normal">50%</text>
+<text x="480" y="380" font-size="13" fill="#8a99a8" text-anchor="middle" font-weight="normal">contig 排名（长 → 短）</text>
+<text x="60" y="200" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">累计长度</text>
+<text x="60" y="218" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">占比</text>
+<text x="480" y="400" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">N50 = 累计达到总长 50% 时那条 contig 的长度；L50 = 它的排名</text>
+</svg>

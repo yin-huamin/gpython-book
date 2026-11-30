@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="560" fill="#ffffff"/>
+<text x="480" y="44" font-size="20" fill="#123a5c" text-anchor="middle" font-weight="bold">全书地图：从 Python 语法到基因组组装</text>
+<rect x="40" y="84" width="880" height="70" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<rect x="40" y="84" width="8" height="70" rx="4" fill="#2f6fa8"/>
+<text x="66" y="114" font-size="16" fill="#123a5c" text-anchor="start" font-weight="bold">第 I 篇</text>
+<text x="66" y="138" font-size="13" fill="#8a99a8" text-anchor="start" font-weight="normal">第 1–7 章</text>
+<text x="300" y="126" font-size="14" fill="#1f2a37" text-anchor="start" font-weight="normal">环境 · 变量 · 字符串 · 容器 · 循环</text>
+<rect x="40" y="170" width="880" height="70" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<rect x="40" y="170" width="8" height="70" rx="4" fill="#2a9d8f"/>
+<text x="66" y="200" font-size="16" fill="#123a5c" text-anchor="start" font-weight="bold">第 II 篇</text>
+<text x="66" y="224" font-size="13" fill="#8a99a8" text-anchor="start" font-weight="normal">第 8–15 章</text>
+<text x="300" y="212" font-size="14" fill="#1f2a37" text-anchor="start" font-weight="normal">函数 · 文件 · FASTA/FASTQ · generator · 类</text>
+<rect x="40" y="256" width="880" height="70" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<rect x="40" y="256" width="8" height="70" rx="4" fill="#e76f51"/>
+<text x="66" y="286" font-size="16" fill="#123a5c" text-anchor="start" font-weight="bold">第 III 篇</text>
+<text x="66" y="310" font-size="13" fill="#8a99a8" text-anchor="start" font-weight="normal">第 16–18 章</text>
+<text x="300" y="298" font-size="14" fill="#1f2a37" text-anchor="start" font-weight="normal">NumPy · axis · Pandas</text>
+<rect x="40" y="342" width="880" height="70" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<rect x="40" y="342" width="8" height="70" rx="4" fill="#2f6fa8"/>
+<text x="66" y="372" font-size="16" fill="#123a5c" text-anchor="start" font-weight="bold">第 IV 篇</text>
+<text x="66" y="396" font-size="13" fill="#8a99a8" text-anchor="start" font-weight="normal">第 19–23 章</text>
+<text x="300" y="384" font-size="14" fill="#1f2a37" text-anchor="start" font-weight="normal">序列算法 · k-mer · 图 · 组装</text>
+<rect x="40" y="428" width="880" height="70" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<rect x="40" y="428" width="8" height="70" rx="4" fill="#2a9d8f"/>
+<text x="66" y="458" font-size="16" fill="#123a5c" text-anchor="start" font-weight="bold">第 V 篇</text>
+<text x="66" y="482" font-size="13" fill="#8a99a8" text-anchor="start" font-weight="normal">第 24–25 章</text>
+<text x="300" y="470" font-size="14" fill="#1f2a37" text-anchor="start" font-weight="normal">Tensor · CNN · Transformer</text>
+<text x="480" y="540" font-size="13" fill="#8a99a8" text-anchor="middle" font-weight="normal">共 25 章：语法是工具，组装是主线</text>
+</svg>

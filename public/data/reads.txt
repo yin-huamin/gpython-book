@@ -1,0 +1,2 @@
+read1	ACGTACGT
+read2	TTTTGGGG

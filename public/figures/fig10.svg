@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="440" fill="#ffffff"/>
+<text x="480" y="40" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">图简化：剪掉 tip，压平 bubble</text>
+<text x="240" y="90" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">简化前</text>
+<text x="710" y="90" font-size="14" fill="#123a5c" text-anchor="middle" font-weight="bold">简化后</text>
+<circle cx="120" cy="220" r="28" fill="#fff" stroke="#2f6fa8" stroke-width="2"/>
+<text x="120" y="225" font-size="13" fill="#123a5c" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="330" cy="220" r="28" fill="#fff" stroke="#2f6fa8" stroke-width="2"/>
+<text x="330" y="225" font-size="13" fill="#123a5c" text-anchor="middle" font-weight="bold">C</text>
+<line x1="150" y1="215" x2="300" y2="205" stroke="#8a99a8" stroke-width="2.4"/><polygon points="300,205 292.2,209.4 291.7,201.6" fill="#8a99a8"/>
+<line x1="150" y1="230" x2="300" y2="240" stroke="#8a99a8" stroke-width="2.4"/><polygon points="300,240 291.7,243.4 292.2,235.6" fill="#8a99a8"/>
+<circle cx="330" cy="120" r="24" fill="#fff" stroke="#8a99a8" stroke-width="2"/>
+<text x="330" y="125" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">tip</text>
+<line x1="300" y1="195" x2="320" y2="140" stroke="#8a99a8" stroke-width="1.8"/><polygon points="320,140 320.9,149.0 313.6,146.3" fill="#8a99a8"/>
+<circle cx="590" cy="220" r="28" fill="#fff" stroke="#2a9d8f" stroke-width="2"/>
+<text x="590" y="225" font-size="13" fill="#123a5c" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="800" cy="220" r="28" fill="#fff" stroke="#2a9d8f" stroke-width="2"/>
+<text x="800" y="225" font-size="13" fill="#123a5c" text-anchor="middle" font-weight="bold">C</text>
+<line x1="620" y1="220" x2="768" y2="220" stroke="#2a9d8f" stroke-width="2.4"/><polygon points="768,220 759.9,223.9 759.9,216.1" fill="#2a9d8f"/>
+<line x1="360" y1="220" x2="540" y2="220" stroke="#e76f51" stroke-width="2"/><polygon points="540,220 531.9,223.9 531.9,216.1" fill="#e76f51"/>
+<text x="450" y="205" font-size="13" fill="#e76f51" text-anchor="middle" font-weight="bold">简化</text>
+<text x="480" y="380" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">tip：只进不出或只出不进的短枝；bubble：两条平行路径汇合</text>
+</svg>

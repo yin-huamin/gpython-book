@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="430" fill="#ffffff"/>
+<text x="480" y="40" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">k-mer 频率谱：singleton 与高覆盖峰</text>
+<line x1="120" y1="350" x2="880" y2="350" stroke="#123a5c" stroke-width="1.6"/>
+<line x1="120" y1="350" x2="120" y2="90" stroke="#123a5c" stroke-width="1.6"/>
+<rect x="190" y="110.79999999999998" width="74" height="239.20000000000002" rx="4" fill="#dbe8f3" stroke="#c9d4df" stroke-width="1.2"/>
+<text x="227" y="100.79999999999998" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="normal">92</text>
+<text x="227" y="374" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">1</text>
+<rect x="325" y="230.39999999999998" width="74" height="119.60000000000001" rx="4" fill="#dbe8f3" stroke="#c9d4df" stroke-width="1.2"/>
+<text x="362" y="220.39999999999998" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="normal">46</text>
+<text x="362" y="374" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">2</text>
+<rect x="460" y="298.0" width="74" height="52.0" rx="4" fill="#f6d9cf" stroke="#c9d4df" stroke-width="1.2"/>
+<text x="497" y="288.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="normal">20</text>
+<text x="497" y="374" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">3</text>
+<rect x="595" y="326.6" width="74" height="23.400000000000002" rx="4" fill="#f6d9cf" stroke="#c9d4df" stroke-width="1.2"/>
+<text x="632" y="316.6" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="normal">9</text>
+<text x="632" y="374" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">4</text>
+<rect x="730" y="337.0" width="74" height="13.0" rx="4" fill="#f6d9cf" stroke="#c9d4df" stroke-width="1.2"/>
+<text x="767" y="327.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="normal">5</text>
+<text x="767" y="374" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">5</text>
+<text x="500" y="404" font-size="13" fill="#8a99a8" text-anchor="middle" font-weight="normal">出现次数</text>
+<text x="70" y="230" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">distinct</text>
+<text x="70" y="248" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="normal">k-mer 数</text>
+<text x="240" y="120" font-size="12" fill="#e76f51" text-anchor="start" font-weight="normal">测序错误 → singleton</text>
+<text x="620" y="150" font-size="12" fill="#2f6fa8" text-anchor="start" font-weight="normal">高覆盖重复 → 高 count</text>
+</svg>

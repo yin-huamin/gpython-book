@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="480" y="40" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">模型与流水线：从 reads 到病毒 contig 判定</text>
+<rect x="40" y="90" width="135" height="56" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="107" y="123" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">one-hot</text>
+<line x1="177" y1="118" x2="192" y2="118" stroke="#8a99a8" stroke-width="2.4"/><polygon points="192,118 183.9,121.9 183.9,114.1" fill="#8a99a8"/>
+<rect x="195" y="90" width="135" height="56" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="262" y="123" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">Conv1d</text>
+<line x1="332" y1="118" x2="347" y2="118" stroke="#8a99a8" stroke-width="2.4"/><polygon points="347,118 338.9,121.9 338.9,114.1" fill="#8a99a8"/>
+<rect x="350" y="90" width="135" height="56" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="417" y="123" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">Pooling</text>
+<line x1="487" y1="118" x2="502" y2="118" stroke="#8a99a8" stroke-width="2.4"/><polygon points="502,118 493.9,121.9 493.9,114.1" fill="#8a99a8"/>
+<rect x="505" y="90" width="135" height="56" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="572" y="123" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">Transformer</text>
+<line x1="642" y1="118" x2="657" y2="118" stroke="#8a99a8" stroke-width="2.4"/><polygon points="657,118 648.9,121.9 648.9,114.1" fill="#8a99a8"/>
+<rect x="660" y="90" width="135" height="56" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="727" y="123" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">FC</text>
+<line x1="797" y1="118" x2="812" y2="118" stroke="#8a99a8" stroke-width="2.4"/><polygon points="812,118 803.9,121.9 803.9,114.1" fill="#8a99a8"/>
+<rect x="815" y="90" width="135" height="56" rx="12" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="882" y="123" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">分类</text>
+<text x="480" y="180" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">模型：局部 motif → 长程依赖 → 判定</text>
+<rect x="50" y="250" width="150" height="58" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="125" y="284" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">reads</text>
+<line x1="202" y1="279" x2="222" y2="279" stroke="#8a99a8" stroke-width="2.4"/><polygon points="222,279 213.9,282.9 213.9,275.1" fill="#8a99a8"/>
+<rect x="225" y="250" width="150" height="58" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="300" y="284" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">组装 contigs</text>
+<line x1="377" y1="279" x2="397" y2="279" stroke="#8a99a8" stroke-width="2.4"/><polygon points="397,279 388.9,282.9 388.9,275.1" fill="#8a99a8"/>
+<rect x="400" y="250" width="150" height="58" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="475" y="284" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">滑窗切片</text>
+<line x1="552" y1="279" x2="572" y2="279" stroke="#8a99a8" stroke-width="2.4"/><polygon points="572,279 563.9,282.9 563.9,275.1" fill="#8a99a8"/>
+<rect x="575" y="250" width="150" height="58" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="650" y="284" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">模型打分</text>
+<line x1="727" y1="279" x2="747" y2="279" stroke="#8a99a8" stroke-width="2.4"/><polygon points="747,279 738.9,282.9 738.9,275.1" fill="#8a99a8"/>
+<rect x="750" y="250" width="150" height="58" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6"/>
+<text x="825" y="284" font-size="12" fill="#123a5c" text-anchor="middle" font-weight="bold">病毒 / 细菌</text>
+<text x="480" y="350" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">流水线：reads → contigs → windows → 概率 → 判定</text>
+<text x="480" y="470" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">真实项目里，组装与分类是两段可以分别替换的模块</text>
+</svg>
