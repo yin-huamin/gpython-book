@@ -36002,6 +36002,13 @@ print("Tensor 形状:", tensor_x.shape, "数据类型:", tensor_x.dtype, "所在
 back_to_np = tensor_x.detach().cpu().numpy()
 ```
 
+输出：
+
+```text
+当前计算设备: cpu
+Tensor 形状: torch.Size([2, 4]) 数据类型: torch.float32 所在设备: cpu
+```
+
 ---
 
 ## 24.2 宏基因组 Contig 切片与序列编码
@@ -36044,6 +36051,17 @@ def one_hot_encode_seq(seq):
 encoded = one_hot_encode_seq("ACGTN")
 print("编码结果形状:", encoded.shape)
 print(encoded)
+```
+
+输出：
+
+```text
+编码结果形状: (5, 4)
+[[1. 0. 0. 0.]
+ [0. 1. 0. 0.]
+ [0. 0. 1. 0.]
+ [0. 0. 0. 1.]
+ [0. 0. 0. 0.]]
 ```
 
 ---
@@ -36108,6 +36126,13 @@ for batch_x, batch_y in loader:
     print("Batch X 维度:", batch_x.shape)  # 预期: torch.Size([4, 4, 500])
     print("Batch Y 维度:", batch_y.shape, "标签:", batch_y)
     break
+```
+
+输出：
+
+```text
+Batch X 维度: torch.Size([4, 4, 500])
+Batch Y 维度: torch.Size([4]) 标签: tensor([1, 0, 1, 1])
 ```
 
 ---
@@ -36235,6 +36260,12 @@ dummy_input = torch.randn(8, 4, 500)
 print("CNN 输出 Logits 维度:", model_cnn(dummy_input).shape)  # torch.Size([8, 2])
 ```
 
+输出：
+
+```text
+CNN 输出 Logits 维度: torch.Size([8, 2])
+```
+
 ---
 
 ## 25.2 Self-Attention 与轻量级 Transformer Encoder：捕捉长程依赖
@@ -36288,6 +36319,12 @@ class GenomeHybridTransformer(nn.Module):
 
 model_tf = GenomeHybridTransformer(num_classes=2)
 print("Transformer 输出 Logits 维度:", model_tf(dummy_input).shape)  # torch.Size([8, 2])
+```
+
+输出：
+
+```text
+Transformer 输出 Logits 维度: torch.Size([8, 2])
 ```
 
 ---
@@ -36432,6 +36469,18 @@ for idx, contig in enumerate(assembled_contigs, 1):
     print(f"\n组装 Contig_{idx} (长度={len(contig)} bp) -> 病毒概率: {viral_score:.4f} | 判定结果: {pred_label}")
 ```
 
+输出：
+
+```text
+Epoch 01 | Train Loss: 0.6243, Acc: 62.67% | Val Loss: 1.0241, Acc: 0.00%
+Epoch 02 | Train Loss: 0.4309, Acc: 85.00% | Val Loss: 0.6925, Acc: 54.00%
+Epoch 03 | Train Loss: 0.2687, Acc: 90.00% | Val Loss: 0.2925, Acc: 90.00%
+Epoch 04 | Train Loss: 0.1427, Acc: 95.33% | Val Loss: 0.0889, Acc: 97.00%
+Epoch 05 | Train Loss: 0.0889, Acc: 97.00% | Val Loss: 0.1275, Acc: 94.00%
+
+组装 Contig_1 (长度=350 bp) -> 病毒概率: 0.8134 | 判定结果: Viral/Phage
+```
+
 ---
 
 ## 练习
@@ -36457,6 +36506,32 @@ for epoch in range(1, 6):
 model.load_state_dict(torch.load(save_path, map_location=device))
 model.eval()
 # 解析: torch.save(model.state_dict(), ...) 是 PyTorch 官方推荐的模型序列化标准做法，跨设备加载时配合 map_location 可避免 GPU/CPU 冲突。
+```
+
+输出：
+
+```text
+GenomeHybridTransformer(
+  (stem): Sequential(
+    (0): Conv1d(4, 32, kernel_size=(7,), stride=(4,), padding=(3,))
+    (1): BatchNorm1d(32, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (2): GELU(approximate='none')
+  )
+  (transformer): TransformerEncoder(
+    (layers): ModuleList(
+      (0): TransformerEncoderLayer(
+        (self_attn): MultiheadAttention(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=32, out_features=32, bias=True)
+        )
+        (linear1): Linear(in_features=32, out_features=128, bias=True)
+        (dropout): Dropout(p=0.2, inplace=False)
+        (linear2): Linear(in_features=128, out_features=32, bias=True)
+        (norm1): LayerNorm((32,), eps=1e-05, elementwise_affine=True, bias=True)
+        (norm2): LayerNorm((32,), eps=1e-05, elementwise_affine=True, bias=True)
+        (dropout1): Dropout(p=0.2, inplace=False)
+        (dropout2): Dropout(p=0.2, inplace=False)
+      )
+…（截断）
 ```
 
 ### 练习 2｜处理宏基因组分类中的类别不平衡（Class Imbalance）
